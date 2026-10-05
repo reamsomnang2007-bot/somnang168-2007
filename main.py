@@ -1,0 +1,10 @@
+print("Enter your name")
+name = input()
+print("Enter your age")
+age = input()
+print("Enter gender")
+gender = input()
+print("Enter 3 score of subject: ")
+s1, s2, s3 = input()
+total = s1 + s2 + s3
+print(f"Total score: {total} point")
